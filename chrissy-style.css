@@ -211,6 +211,39 @@ pre {
     margin: 0.75rem 0 1.5rem;
 }
 
+/* fixing lists..i hope */
+.bio-block {
+  background-color: rgba(54, 40, 34, 0.45);
+  border-left: 4px solid var(--deep-burgundy);
+  padding: 1rem 1.25rem;
+  border-radius: 0 8px 8px 0;
+  color: var(--warm-champagne);
+  margin: 0.75rem 0 1.5rem;
+}
+
+.bio-block p {
+  margin: 0 0 0.5rem;
+}
+
+.bio-block ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  list-style-position: outside;
+}
+
+.bio-block li {
+  margin: 0 0 0.25rem;
+  padding-left: 0;
+}
+
+.bio-block pre {
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0 0 1rem;
+  white-space: pre-wrap;
+}
+
 /* Crawling Ladybug on the Right Side */
 .ladybug {
     position: fixed;

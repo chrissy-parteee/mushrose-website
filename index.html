@@ -7,6 +7,9 @@
     <link rel="icon" type="image/svg+xml" href="images/mushrose-fav.svg">
     <link rel="stylesheet" href="index-style.css">
     <link rel="stylesheet" href="newsletter.css">
+    <script
+        async
+        src="https://widgets.givebutter.com/latest.umd.cjs?acct=YNyssny5IYuaz6zT&p=other"></script>
 </head>
 <body>
     <div class="nav">
@@ -18,24 +21,34 @@
     </div>
 
     <main class="home-content">
-        <p class="placeholder-note">
-            WE STILL HAVE TO FIGURE OUT WHATS ACTUALLY GOING TO GO HERE.<br><br>
-            THE FINAL PROJECT WILL HAVE A BLOG POSTS AND A SIGN UP FORM
-        </p>
+        <section class="blog">
+            <h1>Game Dev Journey Journal</h1>
+            <div class="blog-box">
+                <article class="blog-preview">
+                    <h2>Pixels in Motion</h2>
+                    <p class="date-holder">Dec. 12, 2026</p>   <!-- same idea as subtitle i just couldnt put them in the same id -->
+                    <p class="subtitle">Sneak peak at the first sprites!</p>   <!-- ideally, the subtitle would be like a lighter color than the header -->
+                    <a class="read-more" href="blogs/dec-12/dec-12-2016.html" aria-label="Read More about "Pixels in Motion">Pixels in Motion</a>
+                </article>
+            </div>
+        </section>
 
-        <button class="btn btn-open" id="btn-open">Subscribe</button>
+        
+
+        <button class="btn btn-open" id="btn-open">Subscribe for Updates</button>
     </main>
 
     <section id="modal" class="modal hidden">
         <div class="flex">
-            <img src="./images/mushrose-logo2.png" width="330px" height="220px" alt="Mushrose Studio logo">
+            <img src="./images/mushrose-logo.png" width="330px" height="220px"  alt="Mushrose Studio logo">
             <button id="close-modal" class="close-modal">Close</button>
         </div>
         <div>
             <h1>Stay Connected!</h1>
             <p>Stay updated with the latest news from Mushrose Studio.</p>
-            <input type="email" name="email" placeholder="Enter your email" required>
-            <button class="subscribe-btn" id="btnsubs">Subscribe</button>
+            <!-- <input type="email" name="email" placeholder="Enter your email" required>
+            <button class="subscribe-btn" id="btnsubs">Subscribe</button> -->
+            <givebutter-widget id="LWkxWv"></givebutter-widget>
         </div>
     </section>
 

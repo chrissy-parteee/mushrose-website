@@ -1,0 +1,136 @@
+:root {
+    --deep-burgundy: #710912;
+    --midnight-black: #0D0D0D;
+    --antique-gold: #C28D39;
+    --dark-espresso: #362822;
+    --warm-champagne: #EFE5D2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 900px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 0 1.5rem 4rem;
+    background-color: var(--midnight-black);
+    color: var(--warm-champagne);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.75;
+}
+
+/* Top Navigation */
+.top-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--dark-espresso);
+    margin-bottom: 2.5rem;
+}
+
+.top-nav a {
+    color: var(--antique-gold);
+    text-decoration: none;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease;
+}
+
+.top-nav a:hover {
+    color: var(--warm-champagne);
+}
+
+#logo1 {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
+/* Post heading */
+body > h1 {
+    margin: 0;
+    color: var(--antique-gold);
+    font-size: clamp(2rem, 6vw, 3.25rem);
+    line-height: 1.15;
+}
+
+#sub-header {
+    margin: 0.75rem 0 2rem;
+    color: var(--warm-champagne);
+    font-size: 1.25rem;
+    font-weight: normal;
+    opacity: 0.8;
+}
+#sprite-header {
+    margin: 0.75rem 0 2rem;
+    color: var(--warm-champagne);
+    font-size: 1.25rem;
+    font-weight: normal;
+    opacity: 0.8;
+    text-align: center;
+    
+}
+
+/* Post text */
+pre {
+    margin: 1.5rem 0;
+    padding: 1.5rem;
+    border-left: 4px solid var(--deep-burgundy);
+    border-radius: 0 10px 10px 0;
+    background-color: var(--dark-espresso);
+    color: var(--warm-champagne);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+pre a {
+    color: var(--warm-champagne);
+    font-style: italic; 
+}
+
+pre a:hover {
+    color: var(--antique-gold);
+}
+
+/* Sprite images */
+#bunny-sprites {
+    display: block;
+    width: min(100%, 360px);
+    height: auto;
+    margin: 1.5rem auto;
+    border: 2px solid var(--antique-gold);
+    border-radius: 10px;
+    background-color: var(--midnight-black);
+}
+
+body > img#bunny-sprites {
+    margin-bottom: 2.5rem;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding-right: 1rem;
+        padding-left: 1rem;
+    }
+
+    .nav {
+        min-height: 75px;
+        margin-bottom: 2rem;
+    }
+
+    #logo1 {
+        height: 55px;
+    }
+
+    pre {
+        padding: 1rem;
+        font-size: 1rem;
+    }
+}
