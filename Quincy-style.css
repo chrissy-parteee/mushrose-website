@@ -1,16 +1,7 @@
-:root {
-    --deep-burgundy: #710912;
-    --midnight-black: #0D0D0D;
-    --antique-gold: #C28D39;
-    --dark-espresso: #362822;
-    --warm-champagne: #EFE5D2;
-}
-
-* {
-    box-sizing: border-box;
-}
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
 body {
+  font-family: "Atkinson Hyperlegible", sans-serif;
     background-color: var(--midnight-black);
     color: var(--warm-champagne);
     font-family: Georgia, 'Times New Roman', serif;
@@ -19,6 +10,119 @@ body {
     padding: 2rem 1.5rem 4rem;
     line-height: 1.6;
 }
+
+:root {
+    --deep-burgundy: #710912;
+    --midnight-black: #0D0D0D;
+    --antique-gold: #C28D39;
+    --dark-espresso: #362822;
+    --warm-champagne: #EFE5D2;
+}
+
+.carousel-wrap {
+  position: relative;
+  width: 100%;
+}
+
+table{
+    display: block;
+    width: 100%;
+    border: none;
+}
+
+table tbody{
+    display: flex;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 12px 4px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+table tbody::-webkit-scrollbar{
+  display: none;
+}
+
+table tr{
+    flex: 0 0 280px;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    border: 3px solid --antique-gold;
+    border-radius: 8px;
+    padding: 16px;
+    min-height: 250px;
+    background-color: var(--dark-espresso);
+    /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.6); */
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+    opacity: 70%;
+}
+
+table tr:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  background-color: var(--dark-espresso);
+  opacity: 100%;
+}
+
+table td{
+    display: block;
+    margin-bottom: 8px;
+}
+
+.card-title {
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.card-date {
+    color: var(--warm-champagne);
+    font-size: 0.9rem;
+    text-align: center;
+    font-style: italic;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid --antique-gold;
+  background-color: var(--antique-gold);
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.carousel-btn:hover {
+  background-color: #f0b960;
+  color: var(--dark-espresso);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-btn.prev {
+  left: 8px;
+}
+
+.carousel-btn.next {
+  right: 8px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* body {
+
+} */
 
 /* Top Navigation */
 .top-nav {
@@ -105,54 +209,6 @@ pre {
     font-size: 1rem;
     white-space: pre-wrap;
     margin: 0.75rem 0 1.5rem;
-}
-
-/* Portfolio Carousel */
-.carousel-wrap {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    background-color: var(--dark-espresso);
-    border: 1px solid var(--antique-gold);
-    border-radius: 10px;
-    padding: 1.25rem;
-    margin-top: 1rem;
-}
-
-.carousel-wrap table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-.carousel-wrap td {
-    padding: 0.5rem 0.75rem;
-    vertical-align: middle;
-}
-
-.card-title {
-    color: var(--antique-gold);
-    font-weight: bold;
-    font-size: 1.15rem;
-    width: 32%;
-}
-
-.card-date {
-    color: var(--warm-champagne);
-    background-color: var(--deep-burgundy);
-    border-radius: 4px;
-    text-align: center;
-    font-size: 0.85rem;
-    width: 14%;
-}
-
-.card-desc {
-    color: var(--warm-champagne);
-    font-size: 0.95rem;
-}
-
-.carousel-btn {
-    display: none;
 }
 
 /* Crawling Ladybug on the Right Side */
