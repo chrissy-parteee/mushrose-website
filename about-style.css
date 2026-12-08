@@ -63,6 +63,7 @@ body {
 .top-nav a:hover {
     color: var(--warm-champagne);
 }
+
 .lightmode .top-nav a:hover {
     color: var(--deep-burgundy);
 }
@@ -127,16 +128,14 @@ h3 {
 
 /* Individual Team Cards Centered Flex Layout */
 .indiv-about {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: 1fr;
     gap: 1.25rem;
     width: 100%;
 }
 
 .team-card {
-    flex: 1 1 calc(50% - 0.625rem);
-    max-width: calc(50% - 0.625rem);
+    width: 100%;
     background-color: var(--dark-espresso);
     border: 1.5px solid var(--antique-gold);
     border-radius: 12px;
@@ -150,13 +149,7 @@ h3 {
     background-color: var(--light-latte);
     border: 1.5px solid var(--antique-gold);
     border-radius: 12px;
-    /* padding: 1.5rem;
-    text-align: center;
-    vertical-align: top;
-    width: 50%;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
-    transition: transform 0.2s ease, border-color 0.2s ease; */
-}
+ }
 
 .indiv-about td:hover {
     transform: translateY(-4px);
