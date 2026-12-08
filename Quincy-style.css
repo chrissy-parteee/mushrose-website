@@ -1,16 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
-body {
-  font-family: "Atkinson Hyperlegible", sans-serif;
-    background-color: var(--midnight-black);
-    color: var(--warm-champagne);
-    font-family: Georgia, 'Times New Roman', serif;
-    max-width: 850px;
-    margin: 0 auto;
-    padding: 2rem 1.5rem 4rem;
-    line-height: 1.6;
-}
-
 :root {
     --deep-burgundy: #710912;
     --midnight-black: #0D0D0D;
@@ -19,110 +8,19 @@ body {
     --warm-champagne: #EFE5D2;
 }
 
-.carousel-wrap {
-  position: relative;
-  width: 100%;
-}
-
-table{
-    display: block;
-    width: 100%;
-    border: none;
-}
-
-table tbody{
-    display: flex;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    padding: 12px 4px;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-}
-
-table tbody::-webkit-scrollbar{
-  display: none;
-}
-
-table tr{
-    flex: 0 0 280px;
-    scroll-snap-align: start;
-    display: flex;
-    flex-direction: column;
-    border: 3px solid --antique-gold;
-    border-radius: 8px;
-    padding: 16px;
-    min-height: 250px;
-    background-color: var(--dark-espresso);
-    /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.6); */
-    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
-    opacity: 70%;
-}
-
-table tr:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-  background-color: var(--dark-espresso);
-  opacity: 100%;
-}
-
-table td{
-    display: block;
-    margin-bottom: 8px;
-}
-
-.card-title {
-    font-weight: bold;
-    font-size: 1.2rem;
-    text-align: center;
-}
-
-.card-date {
-    color: var(--warm-champagne);
-    font-size: 0.9rem;
-    text-align: center;
-    font-style: italic;
-}
-
-.carousel-btn {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 10;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  border: 1px solid --antique-gold;
-  background-color: var(--antique-gold);
-  font-size: 1.2rem;
-  cursor: pointer;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
-  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
-}
-
-.carousel-btn:hover {
-  background-color: #f0b960;
-  color: var(--dark-espresso);
-  transform: translateY(-50%) scale(1.1);
-}
-
-.carousel-btn.prev {
-  left: 8px;
-}
-
-.carousel-btn.next {
-  right: 8px;
-}
-
 * {
     box-sizing: border-box;
 }
 
-/* body {
-
-} */
+body {
+    background-color: var(--midnight-black);
+    color: var(--warm-champagne);
+    font-family: Georgia, 'Times New Roman', serif;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+    line-height: 1.65;
+}
 
 /* Top Navigation */
 .top-nav {
@@ -148,9 +46,14 @@ table td{
 }
 
 #logo1 {
-    height: 60px;
+    height: 90px;
     width: auto;
     display: block;
+    transition: transform 0.25s ease;
+}
+
+#logo1:hover {
+    transform: scale(1.03);
 }
 
 /* Profile Header & Picture */
@@ -167,8 +70,8 @@ table td{
 }
 
 #profile-pic {
-    width: 125px;
-    height: 125px;
+    width: 135px;
+    height: 135px;
     object-fit: cover;
     border-radius: 50%;
     border: 3px solid var(--antique-gold);
@@ -211,6 +114,129 @@ pre {
     margin: 0.75rem 0 1.5rem;
 }
 
+ul {
+    padding-left: 1.5rem;
+    margin: 0.75rem 0 1.5rem;
+}
+
+ul li {
+    margin-bottom: 0.4rem;
+    color: var(--warm-champagne);
+}
+
+/* Portfolio Video Carousel */
+.carousel-wrap {
+    position: relative;
+    width: 100%;
+    padding: 0 1.5rem;
+}
+
+table {
+    display: block;
+    width: 100%;
+    border: none;
+}
+
+table tbody {
+    display: flex;
+    gap: 1.25rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 12px 4px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+table tbody::-webkit-scrollbar {
+    display: none;
+}
+
+table tr {
+    flex: 0 0 420px;
+    max-width: 100%;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    border: 2px solid var(--antique-gold);
+    border-radius: 12px;
+    padding: 1.25rem;
+    background-color: var(--dark-espresso);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.55);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+table tr:hover {
+    transform: translateY(-4px);
+    border-color: var(--warm-champagne);
+}
+
+table td {
+    display: block;
+    width: 100%;
+    color: var(--warm-champagne);
+    font-size: 0.95rem;
+}
+
+.card-title {
+    font-weight: bold;
+    font-size: 1.25rem;
+    color: var(--antique-gold);
+    text-align: center;
+}
+
+.card-date {
+    color: var(--warm-champagne);
+    font-size: 0.9rem;
+    text-align: center;
+    font-style: italic;
+    opacity: 0.85;
+}
+
+/* Responsive 16:9 YouTube Video Container inside Portfolio Cards */
+table td iframe,
+table td video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 1.5px solid var(--antique-gold);
+    border-radius: 8px;
+    display: block;
+    margin-top: 0.35rem;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1.5px solid var(--antique-gold);
+    background-color: var(--deep-burgundy);
+    color: var(--warm-champagne);
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.carousel-btn:hover {
+    background-color: var(--antique-gold);
+    color: var(--midnight-black);
+    transform: translateY(-50%) scale(1.08);
+}
+
+.carousel-btn.prev {
+    left: 0;
+}
+
+.carousel-btn.next {
+    right: 0;
+}
+
 /* Crawling Ladybug on the Right Side */
 .ladybug {
     position: fixed;
@@ -233,7 +259,6 @@ pre {
     position: relative;
 }
 
-/* Tiny antennae */
 .ladybug-head::before,
 .ladybug-head::after {
     content: "";
@@ -257,7 +282,6 @@ pre {
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.7);
 }
 
-/* Center wing split line */
 .ladybug-body::before {
     content: "";
     position: absolute;
@@ -269,7 +293,6 @@ pre {
     transform: translateX(-50%);
 }
 
-/* Ladybug spots */
 .ladybug-body::after {
     content: "";
     position: absolute;
@@ -285,7 +308,6 @@ pre {
         9px 8px 0 var(--midnight-black);
 }
 
-/* Crawling motion with subtle wiggle and turn-around */
 @keyframes crawlRightSide {
     0% {
         bottom: 5vh;
@@ -329,12 +351,17 @@ pre {
     }
 }
 
-/* Responsive tweak for smaller screens */
+/* Mobile responsiveness */
 @media (max-width: 600px) {
     .profile-header {
         flex-direction: column;
         text-align: center;
     }
+
+    table tr {
+        flex: 0 0 100%;
+    }
+
     .ladybug {
         right: 8px;
     }
