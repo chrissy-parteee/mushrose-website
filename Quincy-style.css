@@ -152,9 +152,15 @@ table td {
     box-sizing: border-box;
 }
 
-/* body {
-
-} */
+body {
+    background-color: var(--midnight-black);
+    color: var(--warm-champagne);
+    font-family: Georgia, 'Times New Roman', serif;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+    line-height: 1.65;
+}
 
 /* Top Navigation */
 .top-nav {
@@ -195,6 +201,11 @@ table td {
     height: 160px;
     width: auto;
     display: block;
+    transition: transform 0.25s ease;
+}
+
+#logo1:hover {
+    transform: scale(1.03);
 }
 
 /* Profile Header & Picture */
@@ -220,8 +231,8 @@ table td {
 }
 
 #profile-pic {
-    width: 125px;
-    height: 125px;
+    width: 135px;
+    height: 135px;
     object-fit: cover;
     border-radius: 50%;
     border: 3px solid var(--antique-gold);
@@ -369,7 +380,6 @@ pre {
     position: relative;
 }
 
-/* Tiny antennae */
 .ladybug-head::before,
 .ladybug-head::after {
     content: "";
@@ -401,7 +411,6 @@ pre {
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.7);
 }
 
-/* Center wing split line */
 .ladybug-body::before {
     content: "";
     position: absolute;
@@ -413,7 +422,6 @@ pre {
     transform: translateX(-50%);
 }
 
-/* Ladybug spots */
 .ladybug-body::after {
     content: "";
     position: absolute;
@@ -429,7 +437,6 @@ pre {
         9px 8px 0 var(--midnight-black);
 }
 
-/* Crawling motion with subtle wiggle and turn-around */
 @keyframes crawlRightSide {
     0% {
         bottom: 5vh;
@@ -482,11 +489,15 @@ pre {
     }
 }
 
-/* Responsive tweak for smaller screens */
+/* Mobile responsiveness */
 @media (max-width: 600px) {
     .profile-header {
         flex-direction: column;
         text-align: center;
+    }
+
+    table tr {
+        flex: 0 0 100%;
     }
 
     .ladybug {

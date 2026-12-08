@@ -107,9 +107,13 @@ body {
 }
 
 .company-about p {
-    margin: 0;
+    margin: 0 0 0.9rem 0;
     color: var(--warm-champagne);
     font-size: 1rem;
+}
+
+.company-about p:last-child {
+    margin-bottom: 0;
 }
 
 /* Meet the Team Heading */
@@ -121,27 +125,23 @@ h3 {
     margin-bottom: 1.5rem;
 }
 
-/* Individual Team Cards Table */
+/* Individual Team Cards Centered Flex Layout */
 .indiv-about {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
     width: 100%;
-    overflow-x: hidden;
 }
 
-.indiv-about table {
-    width: 100%;
-    border-collapse: separate;
-    border-spacing: 1.25rem;
-    table-layout: fixed;
-}
-
-.indiv-about td {
+.team-card {
+    flex: 1 1 calc(50% - 0.625rem);
+    max-width: calc(50% - 0.625rem);
     background-color: var(--dark-espresso);
     border: 1.5px solid var(--antique-gold);
     border-radius: 12px;
     padding: 1.5rem;
     text-align: center;
-    vertical-align: top;
-    width: 50%;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
     transition: transform 0.2s ease, border-color 0.2s ease;
 }
@@ -163,22 +163,12 @@ h3 {
     border-color: var(--warm-champagne);
 }
 
-.indiv-about td h1 {
+.team-card h2 {
     margin: 0 0 1rem 0;
     font-size: 1.35rem;
     color: var(--warm-champagne);
 }
 
-.indiv-about td h1 a {
-    color: var(--warm-champagne);
-    text-decoration: none;
-}
-
-.indiv-about td h1 a:hover {
-    color: var(--antique-gold);
-}
-
-.indiv-about img,
 .head-img {
     width: 145px;
     height: 145px;
@@ -191,9 +181,33 @@ h3 {
     transition: transform 0.25s ease;
 }
 
-.indiv-about img:hover,
 .head-img:hover {
     transform: scale(1.04);
+}
+
+.team-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1.15rem;
+}
+
+.team-button {
+    display: inline-block;
+    padding: 0.65rem 1rem;
+    border: 1px solid var(--antique-gold);
+    border-radius: 6px;
+    background-color: var(--antique-gold);
+    color: var(--midnight-black);
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.team-button:hover {
+    background-color: var(--warm-champagne);
+    border-color: var(--warm-champagne);
 }
 
 /* Moving Ladybug generated purely in CSS */
@@ -375,15 +389,9 @@ body::after {
 
 /* Mobile responsiveness */
 @media (max-width: 650px) {
-    .indiv-about table {
-        border-spacing: 0;
-        margin: 0;
-    }
-
-    .indiv-about td {
-        display: block;
-        width: 100%;
-        margin-bottom: 1.25rem;
+    .team-card {
+        flex: 1 1 100%;
+        max-width: 100%;
     }
 
     body::after {
