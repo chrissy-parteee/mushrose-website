@@ -3,92 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quincy Malone</title>
+    <meta name="description" content="Quincy Malone — Co-Founder, Web & Game Developer at Mushrose Studio.">
+    <title>Quincy Malone | Mushrose Studio</title>
     <link rel="stylesheet" href="Quincy-style.css">
     <link rel="icon" type="image/svg+xml" href="images/mushrose-fav.svg">
     <script src="carousel.js" defer></script>
 </head>
 <body>
-    <div class="top-nav">
+    <nav class="top-nav" aria-label="Primary Navigation">
         <a href="index.html">Home</a>
-        <a href="/index.html">
-            <img id="logo1" src="images/mushrose-logo2.png" alt="mushrose-logo">
+        <a href="index.html">
+            <img id="logo1" src="images/mushrose-logo2.png" alt="Mushrose Studio logo">
         </a>
         <a href="about.html">About Mushrose</a>
-    </div>
-    <!-- <a href="home.html">Home</a> -->
+    </nav>
 
     <header class="profile-header">
         <img id="profile-pic" src="images/quincy-head.jpg" alt="Quincy Malone">
-        <h1>Quincy Malone</h1>
-        <h4 style="font-weight: normal;">Co-Founder • Junior Web and Game Developer • Cinilope Intern '19</h4>
+        <div class="profile-title">
+            <h1>Quincy Malone</h1>
+            <h4>Co-Founder • Junior Web and Game Developer • Cinilope Intern '19</h4>
+        </div>
     </header>
 
-    <h2>About Me</h2>
-    <pre>
-        Born and raised in Memphis, TN. I'm a current student at the University of 
-        Memphis for my B.S. in general computer science. With a passion in  
-        full-stack web development. I have a minimum of 8 years of game development 
-        experience, stating in my freshman year of high school at Crosstown High School. 
-
-        Most of my time outside of school is spent either with family or my two pets—a 
-        2 year old long haired chihuahua name Papaya and a 2 year old cat (I found as a 
-        kitten) named Lynx!
-
-
-        My main (coding) languages are: 
+    <section class="bio-section">
+        <h2>About Me</h2>
+        <p>
+            Born and raised in Memphis, TN. I'm a current student at the University of
+            Memphis for my B.S. in general computer science, with a passion for
+            full-stack web development. I have a minimum of 8 years of game development
+            experience, starting in my freshman year of high school at Crosstown High School.
+        </p>
+        <p>
+            Most of my time outside of school is spent either with family or my two pets—a
+            2-year-old long-haired chihuahua named Papaya and a 2-year-old cat (found as a
+            kitten) named Lynx!
+        </p>
+        <p>My main coding languages are:</p>
         <ul>
             <li>C#</li>
             <li>ReactJS</li>
-            <li>.Net</li>
+            <li>.NET</li>
             <li>HTML/CSS/JS</li>
             <li>SASS</li>
             <li>Node.js</li>
         </ul>
-    </pre>
-    
-    <h2>My Mushrose Story</h2>
-    <pre>
-        I'm the head/CEO of the company. I handle all payments going into the company as well 
-        as accounts for all members. I also am in charge of most of the art and design in the company, 
-        including logos, textures, and game design elements. 
-    </pre>
+    </section>
 
-    <h2>Portfolio</h2>
-    <!-- want to be able to slide through table -->
-     <div class="carousel-wrap">
-        <button type="button" class="carousel-btn prev" aria-label="Previous Card">&#8592;</button>
+    <section class="bio-section">
+        <h2>My Mushrose Story</h2>
+        <p>
+            I'm the head/CEO of the company. I handle all payments going into the company as well
+            as accounts for all members. I am also in charge of most of the art and design in the company,
+            including logos, textures, and game design elements.
+        </p>
+    </section>
 
-         <table>
-             <tbody>
-                 <tr>
-                     <td class="card-title">Schoolnite</td>
-                     <td class="card-date">Jan 2019</td>
-                     <td class="card-desc">My first experience with gave development. It's a simple FPS (first person shooter) made as a group project.</td>
-                     <td><iframe width="560" height="315" src="https://www.youtube.com/embed/mTsR3ERs6e4?si=jWOfiwg6q9sx06nA" 
-                        title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+    <section class="portfolio-section">
+        <h2>Portfolio</h2>
+        <div class="carousel-wrap">
+            <button type="button" class="carousel-btn prev" aria-label="Previous Card">&#8592;</button>
+
+            <table>
+                <tbody>
+                    <tr>
+                        <td class="card-title">Schoolnite</td>
+                        <td class="card-date">Jan 2019</td>
+                        <td class="card-desc">My first experience with game development. It's a simple FPS (first-person shooter) made as a group project.</td>
+                        <td>
+                            <iframe
+                                width="560"
+                                height="315"
+                                src="https://www.youtube.com/embed/mTsR3ERs6e4?si=jWOfiwg6q9sx06nA"
+                                title="Schoolnite Trailer"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </td>
                     </tr>
                     <tr>
                         <td class="card-title">Crosstown High VR Drunk Driver Simulation (DDS)</td>
                         <td class="card-date">Oct 2019</td>
-                        <td class="card-desc">Quincy and I's first main project! Made for a project for Crosstown High's P.E. 
-                            class. We even got the honor to present this at UofM for a contest. We won the Student’s Choice Award and the Distracted Driving Award. 
-                            The video below is only the teaser of the project.</td>
-                        <td><iframe width="560" height="315" src="https://www.youtube.com/embed/7VjPCdk7dfo?si=TOsqgN1654ZWjkZb" 
-                            title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                        <td class="card-desc">
+                            Our first main project! Made for a project for Crosstown High's P.E.
+                            class, and we even had the honor of presenting it at UofM for a contest, winning
+                            the Student's Choice Award and the Distracted Driving Award. The video below is a teaser of the project.
+                        </td>
+                        <td>
+                            <iframe
+                                width="560"
+                                height="315"
+                                src="https://www.youtube.com/embed/7VjPCdk7dfo?si=TOsqgN1654ZWjkZb"
+                                title="Crosstown High VR Drunk Driver Simulation Teaser"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </td>
                     </tr>
-            </tbody>
-        </table>
-    <button type="button" class="carousel-btn next" aria-label="Next Card">&#8594;</button>
-</div>
+                </tbody>
+            </table>
 
-<!-- Animated Ladybug on the right side -->
-<div class="ladybug" aria-hidden="true">
-    <div class="ladybug-head"></div>
-    <div class="ladybug-body"></div>
-</div>
-    
+            <button type="button" class="carousel-btn next" aria-label="Next Card">&#8594;</button>
+        </div>
+    </section>
+
+    <!-- Animated Ladybug on the right side -->
+    <div class="ladybug" aria-hidden="true">
+        <div class="ladybug-head"></div>
+        <div class="ladybug-body"></div>
+    </div>
 </body>
 </html>
