@@ -92,15 +92,18 @@ h3 {
     margin-bottom: 1.5rem;
 }
 
-/* Individual Team Cards Grid */
+/* Individual Team Cards Centered Flex Layout */
 .indiv-about {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 1.25rem;
     width: 100%;
 }
 
 .team-card {
+    flex: 1 1 calc(50% - 0.625rem);
+    max-width: calc(50% - 0.625rem);
     background-color: var(--dark-espresso);
     border: 1.5px solid var(--antique-gold);
     border-radius: 12px;
@@ -243,8 +246,9 @@ body::after {
 
 /* Mobile responsiveness */
 @media (max-width: 650px) {
-    .indiv-about {
-        grid-template-columns: 1fr;
+    .team-card {
+        flex: 1 1 100%;
+        max-width: 100%;
     }
 
     body::after {
