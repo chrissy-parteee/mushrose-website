@@ -142,7 +142,9 @@ h3 {
 
 .team-links {
     display: flex;
-    flex-wrap: wrap;
+    /* flex-wrap: wrap; */
+    flex-direction: column;
+    align-items: center;
     justify-content: center;
     gap: 0.75rem;
     margin-top: 1.15rem;
@@ -202,41 +204,49 @@ body::after {
         bottom: 5vh;
         transform: rotate(0deg);
     }
+
     15% {
         right: 26px;
         bottom: 30vh;
         transform: rotate(-7deg);
     }
+
     30% {
         right: 18px;
         bottom: 58vh;
         transform: rotate(6deg);
     }
+
     45% {
         right: 24px;
         bottom: 84vh;
         transform: rotate(-4deg);
     }
+
     52% {
         right: 24px;
         bottom: 84vh;
         transform: rotate(180deg);
     }
+
     70% {
         right: 18px;
         bottom: 52vh;
         transform: rotate(173deg);
     }
+
     88% {
         right: 26px;
         bottom: 22vh;
         transform: rotate(187deg);
     }
+
     96% {
         right: 22px;
         bottom: 5vh;
         transform: rotate(180deg);
     }
+
     100% {
         right: 22px;
         bottom: 5vh;
