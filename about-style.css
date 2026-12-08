@@ -3,6 +3,7 @@
     --midnight-black: #0D0D0D;
     --antique-gold: #C28D39;
     --dark-espresso: #362822;
+    --light-latte: #725448;
     --warm-champagne: #EFE5D2;
 }
 
@@ -19,6 +20,17 @@ body {
     padding: 0 1.5rem 4rem;
     min-height: 100vh;
     line-height: 1.65;
+}
+
+.lightmode {
+    background-color: var(--warm-champagne);
+    color: var(--dark-espresso);
+    /* font-family: Georgia, 'Times New Roman', serif;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1.5rem 4rem;
+    min-height: 100vh;
+    line-height: 1.65; */
 }
 
 /* Header Navigation Bar */
@@ -40,12 +52,23 @@ body {
     transition: color 0.2s ease;
 }
 
+.lightmode .top-nav a {
+    color: var(--light-latte);
+    /* text-decoration: none;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease; */
+}
+
 .top-nav a:hover {
     color: var(--warm-champagne);
 }
+.lightmode .top-nav a:hover {
+    color: var(--deep-burgundy);
+}
 
 #logo1 {
-    height: 110px;
+    height: 170px;
     width: auto;
     display: block;
     transition: transform 0.25s ease;
@@ -63,6 +86,16 @@ body {
     padding: 1.75rem 2rem;
     margin-bottom: 2.5rem;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+}
+
+.lightmode .company-about {
+    background-color: var(--light-latte);
+    border: 1.5px solid var(--antique-gold);
+    border-radius: 12px;
+    opacity: 85%;
+    /* padding: 1.75rem 2rem;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55); */
 }
 
 .company-about h1 {
@@ -111,6 +144,18 @@ h3 {
     width: 50%;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
     transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.lightmode .indiv-about td {
+    background-color: var(--light-latte);
+    border: 1.5px solid var(--antique-gold);
+    border-radius: 12px;
+    /* padding: 1.5rem;
+    text-align: center;
+    vertical-align: top;
+    width: 50%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+    transition: transform 0.2s ease, border-color 0.2s ease; */
 }
 
 .indiv-about td:hover {
@@ -188,41 +233,49 @@ body::after {
         bottom: 5vh;
         transform: rotate(0deg);
     }
+
     15% {
         right: 26px;
         bottom: 30vh;
         transform: rotate(-7deg);
     }
+
     30% {
         right: 18px;
         bottom: 58vh;
         transform: rotate(6deg);
     }
+
     45% {
         right: 24px;
         bottom: 84vh;
         transform: rotate(-4deg);
     }
+
     52% {
         right: 24px;
         bottom: 84vh;
         transform: rotate(180deg);
     }
+
     70% {
         right: 18px;
         bottom: 52vh;
         transform: rotate(173deg);
     }
+
     88% {
         right: 26px;
         bottom: 22vh;
         transform: rotate(187deg);
     }
+
     96% {
         right: 22px;
         bottom: 5vh;
         transform: rotate(180deg);
     }
+
     100% {
         right: 22px;
         bottom: 5vh;
@@ -231,52 +284,92 @@ body::after {
 }
 
 .indiv-about {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
 }
 
 .team-card {
-  background-color: var(--dark-espresso);
-  border: 1.5px solid var(--antique-gold);
-  border-radius: 12px;
-  padding: 1.5rem;
-  text-align: center;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+    background-color: var(--dark-espresso);
+    border: 1.5px solid var(--antique-gold);
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+}
+
+.lightmode .team-card {
+    background-color: rgb(104 77 65 / 78%);
+    border: 1.5px solid var(--antique-gold);
+    border-radius: 12px;
+    /* opacity: 85%; */
+    /* padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55); */
 }
 
 .team-card h2 {
-  color: var(--warm-champagne);
+    color: var(--warm-champagne);
 }
 
 .team-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.75rem;
-  margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1rem;
 }
 
 .team-button {
-  display: inline-block;
-  padding: 0.65rem 1rem;
-  border: 1px solid var(--antique-gold);
-  border-radius: 6px;
-  background-color: var(--antique-gold);
-  color: var(--midnight-black);
-  text-decoration: none;
-  font-weight: bold;
+    display: inline-block;
+    padding: 0.65rem 1rem;
+    border: 1px solid var(--antique-gold);
+    border-radius: 6px;
+    background-color: var(--antique-gold);
+    color: var(--midnight-black);
+    text-decoration: none;
+    font-weight: bold;
 }
 
 .team-button:hover {
-  background-color: var(--warm-champagne);
-  border-color: var(--warm-champagne);
+    background-color: var(--warm-champagne);
+    border-color: var(--warm-champagne);
+}
+
+#theme-switch {
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    border-radius: 50%;
+    background-color: var(--midnight-black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+#theme-switch svg:first-of-type {
+    display: none;
+}
+
+.lightmode #theme-switch svg:last-of-type {
+    display: block;
+}
+
+.lightmode #theme-switch svg:first-of-type {
+    display: block;
+}
+
+.lightmode #theme-switch svg:last-of-type {
+    display: none;
 }
 
 @media (max-width: 650px) {
-  .indiv-about {
-    grid-template-columns: 1fr;
-  }
+    .indiv-about {
+        grid-template-columns: 1fr;
+    }
 }
 
 

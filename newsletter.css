@@ -6,6 +6,14 @@
     --warm-champagne: #EFE5D2;
 }
 
+.lightmode {
+    --deep-burgundy: #710912;
+    --midnight-black: #0D0D0D;
+    --antique-gold: #C28D39;
+    --dark-espresso: #362822;
+    --warm-champagne: #EFE5D2;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -26,7 +34,7 @@ body {
 }
 
 /* Main page logo & open-modal button */
-body > img {
+body>img {
     width: 200px;
     height: 150px;
     object-fit: contain;
@@ -48,10 +56,33 @@ body > img {
     transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
+
 .btn:hover,
 .btn-open:hover {
     background-color: var(--antique-gold);
     color: var(--midnight-black);
+    transform: translateY(-2px);
+}
+
+.lightmode .btn,
+.lightmode .btn-open {
+    background-color: var(--antique-gold);
+    color: var(--deep-burgundy);
+    border: 1.5px solid var(--dark-espresso);
+    border-radius: 8px;
+    /* padding: 0.7rem 1.5rem;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    cursor: pointer; */
+    /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55); */
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.lightmode .btn:hover,
+.lightmode .btn-open:hover {
+    background-color: var(--deep-burgundy);
+    color: var(--warm-champagne);
     transform: translateY(-2px);
 }
 
@@ -206,41 +237,49 @@ body::after {
         bottom: 5vh;
         transform: rotate(0deg);
     }
+
     15% {
         right: 26px;
         bottom: 30vh;
         transform: rotate(-7deg);
     }
+
     30% {
         right: 18px;
         bottom: 58vh;
         transform: rotate(6deg);
     }
+
     45% {
         right: 24px;
         bottom: 84vh;
         transform: rotate(-4deg);
     }
+
     52% {
         right: 24px;
         bottom: 84vh;
         transform: rotate(180deg);
     }
+
     70% {
         right: 18px;
         bottom: 52vh;
         transform: rotate(173deg);
     }
+
     88% {
         right: 26px;
         bottom: 22vh;
         transform: rotate(187deg);
     }
+
     96% {
         right: 22px;
         bottom: 5vh;
         transform: rotate(180deg);
     }
+
     100% {
         right: 22px;
         bottom: 5vh;

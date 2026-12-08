@@ -4,6 +4,8 @@
     --antique-gold: #C28D39;
     --dark-espresso: #362822;
     --warm-champagne: #EFE5D2;
+    --light-latte: #684d41;
+
 }
 
 * {
@@ -13,6 +15,16 @@
 body {
     background-color: var(--midnight-black);
     color: var(--warm-champagne);
+    font-family: Georgia, 'Times New Roman', serif;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+    line-height: 1.6;
+}
+
+.lightmode {
+    background-color: var(--warm-champagne);
+    color: var(--dark-espresso);
     font-family: Georgia, 'Times New Roman', serif;
     max-width: 850px;
     margin: 0 auto;
@@ -39,12 +51,25 @@ body {
     transition: color 0.2s ease;
 }
 
+.lightmode .top-nav a {
+    color: var(--light-latte);
+    /* text-decoration: none;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease; */
+}
+
 .top-nav a:hover {
     color: var(--warm-champagne);
 }
 
+.lightmode .top-nav a:hover {
+    color: var(--deep-burgundy);
+}
+
+
 #logo1 {
-    height: 60px;
+    height: 160px;
     width: auto;
     display: block;
 }
@@ -60,6 +85,15 @@ body {
     padding: 1.5rem;
     margin-bottom: 2rem;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.lightmode .profile-header {
+    background-color: var(--light-latte);
+    border: 2px solid var(--antique-gold);
+    border-radius: 12px;
+    /* padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6); */
 }
 
 #profile-pic {
@@ -78,13 +112,19 @@ body {
     font-size: 2.1rem;
 }
 
+.lightmode .profile-title h1 {
+    margin: 0 0 0.35rem 0;
+    color: var(--dark-espresso);
+    font-size: 2.1rem;
+}
+/* 
 .profile-title h4 {
     margin: 0;
     color: var(--antique-gold);
     font-weight: normal;
     font-size: 1rem;
     letter-spacing: 0.5px;
-}
+} */
 
 /* Section Headings & Bio Blocks */
 h2 {
@@ -107,6 +147,15 @@ pre {
     margin: 0.75rem 0 1.5rem;
 }
 
+.lightmode pre {
+    background-color: rgba(104 77 65 / 55%);
+    border-left: 4px solid var(--deep-burgundy);
+    padding: 1rem 1.25rem;
+    border-radius: 0 8px 8px 0;
+    color: var(--dark-espresso);
+}
+
+
 /* Portfolio Carousel */
 .carousel-wrap {
     display: flex;
@@ -118,6 +167,11 @@ pre {
     border-radius: 10px;
     padding: 1.25rem;
     margin-top: 1rem;
+}
+.lightmode .carousel-wrap {
+    background-color: var(--light-latte);
+    border: 1px solid var(--antique-gold);
+    border-radius: 10px;
 }
 
 .carousel-wrap table {
@@ -146,12 +200,59 @@ pre {
     width: 14%;
 }
 
+.lightmode .card-date {
+    color: var(--deep-burgundy);
+    background-color: var(--antique-gold);
+    border-radius: 4px;
+    text-align: center;
+    font-size: 0.85rem;
+    width: 14%;
+}
+
+/* .lightmode .card-date {
+    color: var(--antique-gold);
+    font-size: 0.9rem;
+    text-align: center;
+    font-style: italic;
+} */
+
 .card-desc {
     color: var(--warm-champagne);
     font-size: 0.95rem;
 }
 
 .carousel-btn {
+    display: none;
+}
+
+/* Light-Dark Theme Switch */
+#theme-switch {
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    border-radius: 50%;
+    background-color: var(--midnight-black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+#theme-switch svg:first-of-type {
+    display: none;
+}
+
+.lightmode #theme-switch svg:last-of-type {
+    display: block;
+}
+
+.lightmode #theme-switch svg:first-of-type {
+    display: block;
+}
+
+.lightmode #theme-switch svg:last-of-type {
     display: none;
 }
 
@@ -187,8 +288,16 @@ pre {
     height: 5px;
     background-color: var(--antique-gold);
 }
-.ladybug-head::before { left: 2px; transform: rotate(-25deg); }
-.ladybug-head::after { right: 2px; transform: rotate(25deg); }
+
+.ladybug-head::before {
+    left: 2px;
+    transform: rotate(-25deg);
+}
+
+.ladybug-head::after {
+    right: 2px;
+    transform: rotate(25deg);
+}
 
 .ladybug-body {
     width: 22px;
@@ -235,38 +344,47 @@ pre {
         bottom: 5vh;
         transform: translateX(0) rotate(0deg);
     }
+
     12% {
         bottom: 28vh;
         transform: translateX(-6px) rotate(-8deg);
     }
+
     25% {
         bottom: 52vh;
         transform: translateX(4px) rotate(6deg);
     }
+
     40% {
         bottom: 78vh;
         transform: translateX(-4px) rotate(-5deg);
     }
+
     48% {
         bottom: 85vh;
         transform: translateX(0) rotate(0deg);
     }
+
     52% {
         bottom: 85vh;
         transform: translateX(0) rotate(180deg);
     }
+
     68% {
         bottom: 58vh;
         transform: translateX(5px) rotate(172deg);
     }
+
     84% {
         bottom: 26vh;
         transform: translateX(-5px) rotate(188deg);
     }
+
     96% {
         bottom: 5vh;
         transform: translateX(0) rotate(180deg);
     }
+
     100% {
         bottom: 5vh;
         transform: translateX(0) rotate(360deg);
@@ -279,6 +397,7 @@ pre {
         flex-direction: column;
         text-align: center;
     }
+
     .ladybug {
         right: 8px;
     }

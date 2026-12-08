@@ -3,6 +3,7 @@
     --midnight-black: #0D0D0D;
     --antique-gold: #C28D39;
     --dark-espresso: #362822;
+    --light-latte: #947061;
     --warm-champagne: #EFE5D2;
 }
 
@@ -47,7 +48,7 @@ body {
 
 /* Centered, smaller logo at the top */
 #logo1 {
-    height: 110px;
+    height: 170px;
     width: auto;
     display: block;
     transition: transform 0.25s ease;
@@ -98,6 +99,13 @@ body {
 /* Chrissy / Mya navigation links */
 .nav a:not([href="about.html"]) {
     color: var(--antique-gold);
+    text-decoration: none;
+    margin: 0 1rem;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+}
+.lightmode .nav a:not([href="about.html"]) {
+    color: var(--light-latte);
     text-decoration: none;
     margin: 0 1rem;
     font-size: 1rem;
@@ -164,7 +172,7 @@ body {
 
 .lightmode .blog-preview {
     /* padding: 1.5rem; */
-    background-color: var(--warm-champagne);
+    background-color: var(--light-latte);
     border: 1.5px solid var(--antique-gold);
     border-radius: 12px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
