@@ -1,0 +1,337 @@
+:root {
+    --deep-burgundy: #710912;
+    --midnight-black: #0D0D0D;
+    --antique-gold: #C28D39;
+    --dark-espresso: #362822;
+    --warm-champagne: #EFE5D2;
+    --light-latte: #684d41;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 900px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 0 1.5rem 4rem;
+    background-color: var(--midnight-black);
+    color: var(--warm-champagne);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.75;
+}
+.lightmode {
+    background-color: var(--warm-champagne);
+    color: var(--dark-espresso);
+}
+
+/* Top Navigation */
+.top-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--dark-espresso);
+    margin-bottom: 2.5rem;
+}
+
+.top-nav a {
+    color: var(--antique-gold);
+    text-decoration: none;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease;
+}
+
+.lightmode .top-nav a {
+    color: var(--dark-espresso);
+    text-decoration: none;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease;
+}
+
+.top-nav a:hover {
+    color: var(--warm-champagne);
+}
+
+.lightmode .top-nav a:hover {
+    color: var(--deep-burgundy);
+}
+
+#logo1 {
+    height: 170px;
+    width: auto;
+    display: block;
+}
+
+/* Post heading */
+body > h1 {
+    margin: 0;
+    color: var(--antique-gold);
+    font-size: clamp(2rem, 6vw, 3.25rem);
+    line-height: 1.15;
+}
+
+#sub-header {
+    margin: 0.75rem 0 2rem;
+    color: var(--warm-champagne);
+    font-size: 1.25rem;
+    font-weight: normal;
+    opacity: 0.8;
+}
+
+#sprite-header {
+    margin: 0.75rem 0 2rem;
+    color: var(--warm-champagne);
+    font-size: 1.25rem;
+    font-weight: normal;
+    opacity: 0.8;
+    text-align: center;
+    
+}
+
+.lightmode #sprite-header,
+.lightmode #sub-header{
+    color: var(--light-latte);
+ }
+
+/* Post text */
+pre {
+    margin: 1.5rem 0;
+    padding: 1.5rem;
+    border-left: 4px solid var(--deep-burgundy);
+    border-radius: 0 10px 10px 0;
+    background-color: var(--dark-espresso);
+    color: var(--warm-champagne);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.lightmode pre {
+    background-color: var(--light-latte);
+    opacity: 89%;
+    color: var(--antique-gold);
+}
+
+pre a {
+    color: var(--warm-champagne);
+    font-style: italic; 
+}
+.lightmode pre a {
+    color: var(--antique-gold);
+}
+
+pre a:hover {
+    color: var(--antique-gold);
+}
+.lightmode pre a:hover {
+    color: var(--warm-champagne);
+}
+
+/* Sprite images */
+#bunny-sprites {
+    display: block;
+    width: min(100%, 360px);
+    height: auto;
+    margin: 1.5rem auto;
+    border: 2px solid var(--antique-gold);
+    border-radius: 10px;
+    background-color: transparent;
+}
+
+body > img#bunny-sprites {
+    margin-bottom: 2.5rem;
+}
+
+/* Light-Dark Theme Switch */
+#theme-switch {
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    border-radius: 50%;
+    background-color: var(--midnight-black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+#theme-switch svg:first-of-type {
+    display: none;
+}
+
+.lightmode #theme-switch svg:last-of-type {
+    display: block;
+}
+
+.lightmode #theme-switch svg:first-of-type {
+    display: block;
+}
+
+.lightmode #theme-switch svg:last-of-type {
+    display: none;
+}
+
+/* Crawling Ladybug on the Right Side */
+.ladybug {
+    position: fixed;
+    right: 22px;
+    bottom: -30px;
+    width: 24px;
+    height: 30px;
+    z-index: 999;
+    pointer-events: none;
+    animation: crawlRightSide 18s ease-in-out infinite;
+}
+
+.ladybug-head {
+    width: 12px;
+    height: 8px;
+    background-color: var(--midnight-black);
+    border: 1px solid var(--antique-gold);
+    border-radius: 50% 50% 0 0;
+    margin: 0 auto -2px;
+    position: relative;
+}
+
+/* Tiny antennae */
+.ladybug-head::before,
+.ladybug-head::after {
+    content: "";
+    position: absolute;
+    top: -4px;
+    width: 2px;
+    height: 5px;
+    background-color: var(--antique-gold);
+}
+
+.ladybug-head::before {
+    left: 2px;
+    transform: rotate(-25deg);
+}
+
+.ladybug-head::after {
+    right: 2px;
+    transform: rotate(25deg);
+}
+
+.ladybug-body {
+    width: 22px;
+    height: 24px;
+    background-color: var(--deep-burgundy);
+    border: 1.5px solid var(--antique-gold);
+    border-radius: 50%;
+    margin: 0 auto;
+    position: relative;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.7);
+}
+
+/* Center wing split line */
+.ladybug-body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 1.5px;
+    background-color: var(--midnight-black);
+    transform: translateX(-50%);
+}
+
+/* Ladybug spots */
+.ladybug-body::after {
+    content: "";
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background-color: var(--midnight-black);
+    border-radius: 50%;
+    top: 5px;
+    left: 4px;
+    box-shadow:
+        10px 0 0 var(--midnight-black),
+        1px 8px 0 var(--midnight-black),
+        9px 8px 0 var(--midnight-black);
+}
+
+/* Crawling motion with subtle wiggle and turn-around */
+@keyframes crawlRightSide {
+    0% {
+        bottom: 5vh;
+        transform: translateX(0) rotate(0deg);
+    }
+
+    12% {
+        bottom: 28vh;
+        transform: translateX(-6px) rotate(-8deg);
+    }
+
+    25% {
+        bottom: 52vh;
+        transform: translateX(4px) rotate(6deg);
+    }
+
+    40% {
+        bottom: 78vh;
+        transform: translateX(-4px) rotate(-5deg);
+    }
+
+    48% {
+        bottom: 85vh;
+        transform: translateX(0) rotate(0deg);
+    }
+
+    52% {
+        bottom: 85vh;
+        transform: translateX(0) rotate(180deg);
+    }
+
+    68% {
+        bottom: 58vh;
+        transform: translateX(5px) rotate(172deg);
+    }
+
+    84% {
+        bottom: 26vh;
+        transform: translateX(-5px) rotate(188deg);
+    }
+
+    96% {
+        bottom: 5vh;
+        transform: translateX(0) rotate(180deg);
+    }
+
+    100% {
+        bottom: 5vh;
+        transform: translateX(0) rotate(360deg);
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding-right: 1rem;
+        padding-left: 1rem;
+    }
+
+    .nav {
+        min-height: 75px;
+        margin-bottom: 2rem;
+    }
+
+    #logo1 {
+        height: 55px;
+    }
+
+    pre {
+        padding: 1rem;
+        font-size: 1rem;
+    }
+}

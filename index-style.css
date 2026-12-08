@@ -3,6 +3,15 @@
     --midnight-black: #0D0D0D;
     --antique-gold: #C28D39;
     --dark-espresso: #362822;
+    --light-latte: #947061;
+    --warm-champagne: #EFE5D2;
+}
+
+.lightmode {
+    --deep-burgundy: #710912;
+    --midnight-black: #0D0D0D;
+    --antique-gold: #C28D39;
+    --dark-espresso: #362822;
     --warm-champagne: #EFE5D2;
 }
 
@@ -19,6 +28,12 @@ body {
     min-height: 100vh;
 }
 
+.lightmode {
+    background-color: var(--warm-champagne);
+    color: var(--dark-espresso);
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
 /* Header Navigation Bar */
 .nav {
     position: relative;
@@ -33,7 +48,7 @@ body {
 
 /* Centered, smaller logo at the top */
 #logo1 {
-    height: 110px;
+    height: 170px;
     width: auto;
     display: block;
     transition: transform 0.25s ease;
@@ -61,11 +76,25 @@ body {
     transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
+.lightmode .nav a[href="about.html"] {
+    background-color: var(--antique-gold);
+    color: var(--deep-burgundy);
+    border: 1.5px solid var(--dark-espresso);
+}
+
+
 .nav a[href="about.html"]:hover {
     background-color: var(--antique-gold);
     color: var(--midnight-black);
     transform: translateY(calc(-50% - 2px));
 }
+
+.lightmode .nav a[href="about.html"]:hover {
+    background-color: var(--deep-burgundy);
+    color: var(--warm-champagne);
+    transform: translateY(calc(-50% - 2px));
+}
+
 
 /* Chrissy / Mya navigation links */
 .nav a:not([href="about.html"]) {
@@ -75,9 +104,20 @@ body {
     font-size: 1rem;
     transition: color 0.2s ease;
 }
+.lightmode .nav a:not([href="about.html"]) {
+    color: var(--light-latte);
+    text-decoration: none;
+    margin: 0 1rem;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+}
 
 .nav a:not([href="about.html"]):hover {
     color: var(--warm-champagne);
+}
+
+.lightmode .nav a:not([href="about.html"]):hover {
+    color: var(--deep-burgundy);
 }
 
 /* Main Homepage Content Area */
@@ -106,7 +146,7 @@ body {
 }
 
 
-.blog > h1 {
+.blog>h1 {
     color: var(--antique-gold);
     font-size: clamp(1.8rem, 5vw, 2.5rem);
     margin: 0 0 1.25rem;
@@ -130,9 +170,24 @@ body {
     width: min(45%, 480px);
 }
 
+.lightmode .blog-preview {
+    /* padding: 1.5rem; */
+    background-color: var(--light-latte);
+    border: 1.5px solid var(--antique-gold);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+    /* width: min(45%, 480px); */
+}
+
 .blog-preview h2 {
     margin: 0;
     color: var(--warm-champagne);
+    font-size: 1.6rem;
+}
+
+.lightmode .blog-preview h2 {
+    /* margin: 0; */
+    color: var(--deep-burgundy);
     font-size: 1.6rem;
 }
 
@@ -148,7 +203,13 @@ body {
     opacity: 0.8;
 }
 
-.read-more{
+.lightmode .subtitle {
+    /* margin: 0.5rem 0 1.25rem; */
+    color: var(--dark-espresso);
+    opacity: 0.8;
+}
+
+.read-more {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
@@ -161,12 +222,60 @@ body {
     transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
+.lightmode .read-more {
+    /* display: inline-flex; */
+    /* align-items: center; */
+    /* gap: 0.5rem; */
+    /* padding: 0.65rem 1rem; */
+    border: 1.5px solid var(--dark-espresso);
+    border-radius: 8px;
+    background-color: var(--antique-gold);
+    color: var(--deep-burgundy);
+    /* text-decoration: none; */
+    /* transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease; */
+}
+
 .read-more:hover {
     background-color: var(--antique-gold);
     color: var(--midnight-black);
     transform: translateY(-2px);
 }
 
+.lightmode .read-more:hover {
+    background-color: var(--deep-burgundy);
+    color: var(--warm-champagne);
+    transform: translateY(-2px);
+}
+
+#theme-switch {
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    border-radius: 50%;
+    background-color: var(--midnight-black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+#theme-switch svg:first-of-type {
+    display: none;
+}
+
+.lightmode #theme-switch svg:last-of-type{
+    display: block;
+}
+
+.lightmode #theme-switch svg:first-of-type {
+    display: block;
+}
+
+.lightmode #theme-switch svg:last-of-type {
+    display: none;
+}
 
 /* Mobile responsiveness */
 @media (max-width: 600px) {
@@ -184,4 +293,8 @@ body {
     .nav a[href="about.html"]:hover {
         transform: translateY(-2px);
     }
+}
+
+html {
+    scrollbar-gutter: stable;
 }
